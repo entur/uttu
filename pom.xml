@@ -58,7 +58,7 @@
         <prettier-maven-plugin.version>0.22</prettier-maven-plugin.version>
         <plugin.prettier.goal>write</plugin.prettier.goal>
 
-        <awssdk.version>2.59.11</awssdk.version>
+        <awssdk.version>2.59.16</awssdk.version>
     </properties>
 
     <distributionManagement>
@@ -464,7 +464,7 @@
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>build-helper-maven-plugin</artifactId>
-                <version>3.8.0</version>
+                <version>3.9.0</version>
                 <executions>
                     <execution>
                         <id>build-helper-generate-sources</id>
