@@ -59,6 +59,7 @@
         <plugin.prettier.goal>write</plugin.prettier.goal>
 
         <awssdk.version>2.59.11</awssdk.version>
+        <janino.version>3.1.12</janino.version>
     </properties>
 
     <distributionManagement>
@@ -246,6 +247,7 @@
         <dependency>
             <groupId>org.codehaus.janino</groupId>
             <artifactId>janino</artifactId>
+            <version>${janino.version}</version>
         </dependency>
 
         <dependency>
