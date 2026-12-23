@@ -20,7 +20,7 @@
     <parent>
         <groupId>org.entur.ror</groupId>
         <artifactId>superpom</artifactId>
-        <version>7.7.0</version>
+        <version>7.8.0</version>
     </parent>
 
     <groupId>no.rutebanken</groupId>
@@ -37,13 +37,13 @@
     </scm>
 
     <properties>
-        <entur.helpers.version>7.4.0</entur.helpers.version>
+        <entur.helpers.version>7.5.1</entur.helpers.version>
 
         <entur-google-pubsub-version>${entur.helpers.version}</entur-google-pubsub-version>
         <gcp-storage.version>${entur.helpers.version}</gcp-storage.version>
 
         <postgis-jdbc.version>2025.1.1</postgis-jdbc.version>
-        <geotools.version>35.2</geotools.version>
+        <geotools.version>35.3</geotools.version>
         <wololo.version>0.18.1</wololo.version>
 
         <commons-io.version>2.22.0</commons-io.version>
@@ -51,14 +51,14 @@
         <graphql-extended-scalars.version>24.1</graphql-extended-scalars.version>
         <netex-java-model.version>2.0.16.3</netex-java-model.version>
 
-        <jakarta-xml-bind.version>4.0.5</jakarta-xml-bind.version>
-        <glassfish-jaxb.version>4.0.9</glassfish-jaxb.version>
+        <jakarta-xml-bind.version>4.0.6</jakarta-xml-bind.version>
+        <glassfish-jaxb.version>4.0.10</glassfish-jaxb.version>
 
         <prettier-java.version>2.6.0</prettier-java.version>
         <prettier-maven-plugin.version>0.22</prettier-maven-plugin.version>
         <plugin.prettier.goal>write</plugin.prettier.goal>
 
-        <awssdk.version>2.59.11</awssdk.version>
+        <awssdk.version>2.61.3</awssdk.version>
         <janino.version>3.1.12</janino.version>
     </properties>
 
@@ -315,7 +315,7 @@
         <dependency>
             <groupId>com.amazonaws.secretsmanager</groupId>
             <artifactId>aws-secretsmanager-jdbc</artifactId>
-            <version>3.0.0</version>
+            <version>3.0.1</version>
         </dependency>
 
         <dependency>
@@ -466,7 +466,7 @@
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>build-helper-maven-plugin</artifactId>
-                <version>3.8.0</version>
+                <version>3.9.0</version>
                 <executions>
                     <execution>
                         <id>build-helper-generate-sources</id>
