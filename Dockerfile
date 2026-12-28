@@ -10,4 +10,5 @@ COPY --from=builder --chown=0:0 /home/nonroot/extracted/spring-boot-loader/ ./
 COPY --from=builder --chown=0:0 /home/nonroot/extracted/snapshot-dependencies/ ./
 COPY --from=builder --chown=0:0 /home/nonroot/extracted/application/ ./
 EXPOSE 8080
-ENTRYPOINT [ "/usr/bin/java", "-jar", "application.jar" ]
+# Flags that the code needs. Memory and GC flags are in JDK_JAVA_OPTIONS in the chart.
+ENTRYPOINT [ "/usr/bin/java", "--enable-native-access=ALL-UNNAMED", "--sun-misc-unsafe-memory-access=allow", "-jar", "application.jar" ]
