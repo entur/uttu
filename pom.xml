@@ -37,7 +37,7 @@
     </scm>
 
     <properties>
-        <entur.helpers.version>7.5.1</entur.helpers.version>
+        <entur.helpers.version>7.5.2</entur.helpers.version>
 
         <entur-google-pubsub-version>${entur.helpers.version}</entur-google-pubsub-version>
         <gcp-storage.version>${entur.helpers.version}</gcp-storage.version>
@@ -58,7 +58,7 @@
         <prettier-maven-plugin.version>0.22</prettier-maven-plugin.version>
         <plugin.prettier.goal>write</plugin.prettier.goal>
 
-        <awssdk.version>2.61.3</awssdk.version>
+        <awssdk.version>2.61.7</awssdk.version>
         <janino.version>3.1.12</janino.version>
     </properties>
 
